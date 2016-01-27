@@ -1,3 +1,4 @@
 Date | Todo
 :---: | :---
 2016-01-27 | <ul><li>Todo?</li><li>todo2</li><li>todo today</li></ul>
+2016-01-27 | <ul><li>write it</li><li>add it</li><li>commit</li><li>push it</li></ul>
