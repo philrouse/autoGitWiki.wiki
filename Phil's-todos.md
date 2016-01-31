@@ -5,4 +5,4 @@ Date | Todo
 2016-01-27 | <ul><li><s>todo more</s></li><li><s>yet more todos</s></li></ul>
 2016-01-27 | <ul><li>more todo</li></ul>
 2016-01-27 | <ul><li>Be able to check off todos</li><li>View todos</li></ul>
-2016-02-01 | <ul><li>Make gitWikiTodo class</li><li>Documentation</li></ul>
+2016-02-01 | <ul><li><s>Make gitWikiTodo class</s></li><li>Documentation</li></ul>
