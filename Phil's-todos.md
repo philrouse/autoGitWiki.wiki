@@ -7,3 +7,4 @@ Date | Todo
 2016-01-27 | <ul><li><s>Be able to check off todos</s></li><li><s>View todos</s></li></ul>
 2016-02-01 | <ul><li><s>Make gitWikiTodo class</s></li><li>Documentation</li></ul>
 2016-02-01 | <ul><li>deploy new todoTool</li><li>test in labs</li></ul>
+2016-02-01 | <ul><li>cross off this todo</li></ul>
