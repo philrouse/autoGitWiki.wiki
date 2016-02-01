@@ -8,4 +8,4 @@ Date | Todo
 2016-02-01 | <ul><li><s>Make gitWikiTodo class</s></li><li>Documentation</li></ul>
 2016-02-01 | <ul><li>deploy new todoTool</li><li><s>test in labs</s></li></ul>
 2016-02-01 | <ul><li><s>cross off this todo</s></li></ul>
-2016-02-01 | <ul><li>PEP8 compliant</li></ul>
+2016-02-01 | <ul><li><s>PEP8 compliant</s></li></ul>
