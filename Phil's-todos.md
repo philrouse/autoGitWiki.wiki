@@ -9,3 +9,4 @@ Date | Todo
 2016-02-01 | <ul><li>deploy new todoTool</li><li><s>test in labs</s></li></ul>
 2016-02-01 | <ul><li><s>cross off this todo</s></li></ul>
 2016-02-01 | <ul><li><s>PEP8 compliant</s></li></ul>
+2016-04-22 | <ul><li>Add additional git pull to make sure user has latest version before writing and committing</li></ul>
